@@ -10,7 +10,7 @@ Due to compliance with modern Android security and network APIs, NetworkScanner 
 
 🗣️ Language Support
 
-Important Note: The user interface of the NetworkScanner application is only available in French.
+Important Note: The user interface of the NetworkScanner application is **only available in French.**
 
 ⬇️ Installation Guide
 
@@ -18,13 +18,11 @@ Download the APK File: Obtain the latest stable version of the NetworkScanner.ap
 
 $$Releases$$
 
- (link-to-your-releases-page) page of this repository.
-
 Phone Preparation: On your Android device, go to Settings and enable the permission to install applications from Unknown Sources (this step is necessary when installing an application outside the Google Play Store).
 
 Installation: Locate the downloaded APK file in your file manager and tap on it to start the installation process.
 
-Permissions: Upon first launch, the application will request network access and location permissions (required for local network detection on recent APIs). Please grant these permissions to ensure proper network analysis functionality.
+Permissions: Upon first launch, the application will request Bluetooth access and location permissions (required for local network detection on recent APIs). Please grant these permissions to ensure proper network analysis functionality.
 
 ## 🇫🇷 NetworkScanner, un outil d'analyse réseau puissant et fonctionnel !
 
@@ -36,7 +34,7 @@ Pour des raisons de conformité avec les API de sécurité et de réseau moderne
 
 🗣️ Support Linguistique
 
-Note Importante : L'interface utilisateur de l'application NetworkScanner est uniquement disponible en français.
+Note Importante : L'interface utilisateur de l'application NetworkScanner est **uniquement disponible en français.**
 
 ⬇️ Guide d'Installation
 
@@ -44,10 +42,8 @@ Téléchargement du Fichier APK : Obtenez la dernière version stable de Network
 
 $$Releases$$
 
- (lien-vers-votre-page-releases) de ce dépôt.
-
 Préparation du Téléphone : Sur votre appareil Android, accédez aux Paramètres et activez l'autorisation d'installer des applications provenant de Sources Inconnues (cette étape est nécessaire lors de l'installation d'une application hors du Google Play Store).
 
 Installation : Localisez le fichier APK téléchargé dans votre gestionnaire de fichiers et appuyez dessus pour lancer le processus d'installation.
 
-Autorisations : Au premier lancement, l'application demandera les autorisations d'accès réseau et de localisation (nécessaire pour la détection du réseau local sur les API récentes). Veuillez accorder ces autorisations pour garantir le bon fonctionnement de l'analyse réseau.
+Autorisations : Au premier lancement, l'application demandera les autorisations d'accès Bluetooth et de localisation (nécessaire pour la détection du réseau local sur les API récentes). Veuillez accorder ces autorisations pour garantir le bon fonctionnement de l'analyse réseau.
